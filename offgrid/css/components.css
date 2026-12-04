@@ -1,0 +1,30 @@
+/* ===== OFFGRID — reusable components: cards, swatches, chips, forms ===== */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.card{position:relative}
+.card .ph{aspect-ratio:4/5;position:relative;overflow:hidden;border:1px solid var(--line);transition:.4s}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .45s,transform .7s}
+.card .ph .alt{opacity:0}
+.card:hover .ph{border-color:var(--navy2);box-shadow:0 0 40px -10px var(--navy2)}
+.card:hover .ph .alt{opacity:1}.card:hover .ph img{transform:scale(1.04)}
+.card .tag{position:absolute;top:10px;left:10px;z-index:2;background:#000c;border:1px solid var(--line);font-size:9px;letter-spacing:.2em;text-transform:uppercase;padding:3px 8px}
+.card .meta{display:flex;justify-content:space-between;gap:10px;margin-top:12px;align-items:flex-start}
+.card h3{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.card .sub{font-size:11px;color:var(--mute);margin-top:2px}
+.card .price{font-size:12px;margin-top:4px}
+.plus{width:30px;height:30px;border:1px solid var(--line);display:grid;place-items:center;font-size:16px;flex:none;transition:.25s}
+.plus:hover{background:var(--navy2);border-color:var(--navy2)}
+.sw{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.sw i{width:16px;height:16px;border-radius:50%;border:1px solid #fff5;cursor:pointer;display:block;transition:.2s;position:relative}
+.sw i:hover{transform:scale(1.2)}
+.sw i.on{outline:1px solid #fff;outline-offset:3px}
+.sw.lg i{width:28px;height:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:8px 14px;border:1px solid var(--line);font-size:10px;letter-spacing:.2em;text-transform:uppercase;transition:.25s;cursor:pointer}
+.chip:hover{border-color:#fff}.chip.on{background:#fff;color:#000;border-color:#fff}
+.sizes{display:flex;gap:8px}.sizes .chip{min-width:46px;text-align:center;padding:10px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;margin:0 0 32px;gap:20px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(28px,4.6vw,60px)}
+select,.field{background:#0c0d12;border:1px solid var(--line);color:var(--ink);padding:10px 14px;font:inherit;font-size:11px;letter-spacing:.15em;text-transform:uppercase}
+.empty{padding:80px 0;text-align:center;color:var(--mute)}
+.qty{display:inline-flex;border:1px solid var(--line)}.qty button{width:30px;height:32px}.qty span{width:34px;display:grid;place-items:center}
+.corner{position:absolute;width:14px;height:14px;border:1px solid #fff9}
